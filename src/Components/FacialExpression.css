@@ -1,0 +1,143 @@
+/* Base Styling */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #658b28;
+    color: #1c1c1c;
+}
+
+/* Container */
+.facial-container {
+    height: 100vh;
+    padding: 40px;
+    /* background-color: #f3f3f5; */
+    box-sizing: border-box;
+}
+
+/* Top Section */
+.firstdiv {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    justify-content: start;
+    flex-wrap: wrap;
+}
+
+/* Video Styles */
+video {
+    width: 300px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Text & Buttons beside video */
+.first2 {
+    max-width: 400px;
+}
+
+.first2 h1 {
+    margin: 0 0 10px;
+    font-size: 24px;
+}
+
+.first2 p {
+    margin: 0 0 16px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.first2 button {
+    padding: 10px 18px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    background-color: #7a3df4;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s ease;
+}
+
+/* .spin:hover{
+    animation: spin 1s linear 1;
+animation-delay: 1s;
+animation-fill-mode: forwards; /* Keep final rotated state */
+/* animation: spin 1s linear infinite;
+
+} */
+
+.spin {
+    width: 10px;
+    height: 10px;
+    background-color: #7a4caf;
+    border-radius: 8px;
+    color: white;
+    /* font-size: 2rem; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /* Animation properties */
+    animation: spin 2s linear infinite;
+    animation-delay: 1s;
+    /* Wait 1 second before starting */
+}
+
+/* Keyframes for rotation */
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+.first2 button:hover {
+    background-color: #612ee0;
+}
+
+/* Expression Text */
+.expression {
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.expression p {
+    display: inline-block;
+    margin-left: 8px;
+    font-weight: normal;
+    color: #333;
+}
+
+/* Song List */
+.song-list {
+    margin-top: 40px;
+}
+
+.song-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #fff;
+    padding: 12px 20px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.song-item p {
+    margin: 0;
+    font-weight: 500;
+    color: #333;
+}
+
+/* Audio Player */
+.song-item audio {
+    width: 200px;
+    flex-wrap: wrap;
+}
